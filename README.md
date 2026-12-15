@@ -63,8 +63,8 @@ pip install numpy matplotlib scikit-learn
 ## Usage
 
 ```bash
-git clone https://github.com/<your-username>/<repository-name>.git
-cd <repository-name>
+git clone https://github.com/DripXDipu/Project-1-isl.git
+cd Project-1-isl
 python digital_twin_sim.py
 ```
 
